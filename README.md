@@ -24,6 +24,7 @@ CRC/USD** de Costa Rica, usando principalmente indicadores del **Banco Central d
 │  ├─ Definicion/
 │  ├─ Preprocesamiento/
 │  └─ Resultados/            # resultados.ipynb, tablas y figuras de Fase 3
+├─ modeloweb/                # modelo exportado (.joblib) + página web de prueba
 └─ docs/
    └─ fuentes/               # índice de fuentes y su documentación
 ```
@@ -64,6 +65,16 @@ del procedimiento previo, el dataset corregido, la matriz de experimentos A–F,
 comparación de modelos y los intervalos calibrados. El resumen está en
 `Fases/Resultados/resumen_ejecutivo.md` y el guion de la presentación en
 `Fases/Resultados/guion_presentacion.md`.
+
+Para una versión reducida (solo grupos A–F con Ridge, lista para Google Colab), usar
+`Fases/Resultados/resultados_simplificado.ipynb` y subir junto con
+`data/clean/dataset_modelado_diario_v2.csv`. El CSV se genera con
+`Fases/Preprocesamiento/Preprocesamiento_v2.ipynb`.
+
+Para probar el modelo final en una página web estática, abrir `modeloweb/index.html`.
+El modelo exportado está en `modeloweb/modelo_ridge_b.joblib` y los coeficientes en
+`modeloweb/modelo_ridge_b.json`. La evaluación de 2026 (Ridge B MAE 4,62 vs persistencia
+5,81) está en `Fases/Resultados/probar_modelo.ipynb` y en la misma página web.
 
 **Datos actualizados:** BCCR 2026-11-19 (el snapshot 2026-09-07 se conserva en
 `data/raw/bccr_snapshot_2026-09-07/`).

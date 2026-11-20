@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modelo Ridge B — Tipo de cambio CRC/USD</title>
+<style>
+  :root{
+    --bg:#f4f7fb; --card:#ffffff; --ink:#1f2937; --muted:#6b7280;
+    --blue:#1f4e79; --blue2:#2e6da4; --line:#e5e7eb; --green:#0f766e;
+    --amber:#b45309; --red:#b91c1c;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+       font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.5}
+  header{background:linear-gradient(135deg,var(--blue),#12324d);color:#fff;padding:36px 20px}
+  header .wrap{max-width:980px;margin:0 auto}
+  header h1{margin:0 0 6px;font-size:clamp(22px,3vw,32px)}
+  header p{margin:0;opacity:.92}
+  main{max-width:980px;margin:0 auto;padding:22px 16px 50px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;
+        padding:20px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+  .card h2{margin:0 0 6px;font-size:19px;color:var(--blue)}
+  .muted{color:var(--muted)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+        gap:14px;margin-top:14px}
+  .label{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.04em;
+         color:var(--muted);margin-bottom:3px}
+  .value{display:block;font-size:17px;font-weight:600}
+  .value.big{font-size:28px;color:var(--blue)}
+  .badge{display:inline-block;background:#fef3c7;color:var(--amber);
+         border:1px solid #fde68a;border-radius:999px;padding:2px 9px;
+         font-size:12px;font-weight:700;margin-left:6px}
+  .banner{background:#fff7ed;border:1px solid #fed7aa;border-radius:10px;
+          padding:10px 12px;margin-top:12px;color:#7c2d12;font-size:14px}
+  select{width:100%;max-width:320px;padding:9px 11px;border:1px solid #cbd5e1;
+         border-radius:9px;background:#fff;font-size:15px;margin:8px 0 4px}
+  .btn{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;
+       padding:10px 14px;border-radius:9px;font-weight:600;margin:8px 8px 0 0}
+  .btn.secondary{background:#fff;color:var(--blue);border:1px solid var(--blue)}
+  .nota{background:#eff6ff;border:1px solid #bfdbfe;border-radius:12px;
+        padding:16px;margin-top:16px;font-size:14px;color:#1e3a5f}
+  footer{max-width:980px;margin:0 auto;padding:0 16px 30px;color:var(--muted);font-size:13px}
+  code{background:#f1f5f9;padding:1px 5px;border-radius:5px}
+  .ok{color:var(--green);font-weight:700}
+  .warn{color:var(--amber);font-weight:700}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Modelo Ridge B — Tipo de cambio CRC/USD</h1>
+    <p>Predicción a 20 sesiones hábiles · BCCR indicador 318 · Grupo B: historia del TC + calendario</p>
+  </div>
+</header>
+
+<main>
+  <section class="card">
+    <h2>Pronóstico desde el último dato</h2>
+    <p class="muted">El modelo final se entrenó con todos los datos cuyo objetivo a 20 sesiones ya se realizó antes del último dato disponible.</p>
+    <div id="actual">Cargando…</div>
+  </section>
+
+  <section class="card">
+    <h2>Evaluación 2026</h2>
+    <p class="muted">Walk-forward: el modelo se reentrena con datos anteriores a cada fecha.
+      Esta es la evaluación final de 2026; no usar para ajustar el modelo.</p>
+    <div id="eval2026">Cargando…</div>
+  </section>
+
+  <section class="card">
+    <h2>Backtest histórico</h2>
+    <p class="muted">Selecciona una fecha. El backtest usa modelos reentrenados en cada bloque
+      (walk-forward), no el modelo final aplicado hacia atrás.</p>
+    <select id="fecha" aria-label="Fecha de backtest"></select>
+    <button class="btn secondary" id="btn2026" type="button">Ir a una fecha de 2026</button>
+    <div id="hist">Cargando…</div>
+  </section>
+
+  <section class="card">
+    <h2>Modelo y descarga</h2>
+    <div id="modelo">Cargando…</div>
+    <p>
+      <a class="btn" href="modelo_ridge_b.joblib" download>Descargar modelo (.joblib)</a>
+      <a class="btn secondary" href="modelo_ridge_b.json" download>Descargar coeficientes (.json)</a>
+    </p>
+    <p class="muted">Para cargarlo en Python: <code>joblib.load("modelo_ridge_b.joblib")</code>.
+      Ver <code>ejemplo_uso.py</code>.</p>
+  </section>
+
+  <section class="nota">
+    <strong>Advertencias:</strong>
+    <ul>
+      <li>Son <strong>20 sesiones hábiles</strong>, no 20 días calendario (≈ 28 días).</li>
+      <li>El último dato del CSV es <strong>2026-11-18</strong>. Para pronosticar una fecha
+        posterior, primero hay que actualizar el CSV con <code>Preprocesamiento_v2.ipynb</code>.</li>
+      <li>El rango del 80 % es <strong>orientativo</strong> (residuos de entrenamiento, no calibrado).</li>
+      <li>La prueba 2025–2026 <strong>ya se evaluó</strong> (2026 en esta página). No reajustar
+        el modelo con esos resultados.</li>
+      <li>Es una predicción del tipo de cambio de referencia, no una garantía ni un precio intradía.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  Modelo Ridge(alpha=10) + StandardScaler · Features del grupo B · Datos BCCR/FRED.
+</footer>
+
+<script src="datos_modelo.js"></script>
+<script>
+(function () {
+  const M = window.MODELO;
+  const P = window.PREDICCIONES || [];
+  const nf = new Intl.NumberFormat("es-CR", {minimumFractionDigits: 2, maximumFractionDigits: 2});
+  const nf3 = new Intl.NumberFormat("es-CR", {minimumFractionDigits: 3, maximumFractionDigits: 3});
+
+  function predictRet(x) {
+    let y = M.intercept;
+    for (let i = 0; i < M.features.length; i++) {
+      y += M.coef[i] * ((x[i] - M.mean[i]) / M.scale[i]);
+    }
+    return y;
+  }
+
+  function renderActual() {
+    const yhat = predictRet(M.last_features);
+    const tc = M.last_tc * Math.exp(yhat / 100);
+    const diff = tc - M.last_tc;
+    const coincide = Math.abs(tc - M.tc_previsto) < 0.01;
+    document.getElementById("actual").innerHTML = `
+      <div class="grid">
+        <div><span class="label">Último dato</span><span class="value">${M.last_date}</span></div>
+        <div><span class="label">TC actual</span><span class="value">₡${nf.format(M.last_tc)}</span></div>
+        <div><span class="label">Retorno previsto</span><span class="value">${yhat >= 0 ? "+" : ""}${nf3.format(yhat)} %</span></div>
+        <div><span class="label">TC previsto (20 sesiones)</span><span class="value big">₡${nf.format(tc)}</span></div>
+        <div><span class="label">Cambio</span><span class="value">${diff >= 0 ? "+" : ""}₡${nf.format(diff)}</span></div>
+        <div><span class="label">Fecha objetivo</span><span class="value">${M.target_date} <span class="muted">(aprox.)</span></span></div>
+        <div><span class="label">Rango 80% aprox.</span><span class="value">₡${nf.format(M.rango_80_aprox[0])} – ₡${nf.format(M.rango_80_aprox[1])}</span></div>
+        <div><span class="label">Verificación</span><span class="value ${coincide ? "ok" : "warn"}">${coincide ? "✓ coincide con Python" : "⚠ revisar"}</span></div>
+      </div>
+      <p class="muted">20 sesiones hábiles ≈ 28 días calendario. El rango es orientativo, no calibrado.</p>
+    `;
+  }
+
+  function renderHist() {
+    const f = document.getElementById("fecha").value;
+    const r = P.find(x => x.fecha === f);
+    const box = document.getElementById("hist");
+    if (!r) {
+      box.innerHTML = '<p class="muted">No hay datos para esa fecha.</p>';
+      return;
+    }
+    const badge = r.test ? '<span class="badge">PRUEBA 2025–2026</span>' : '';
+    const real = (r.tc_real === null || r.tc_real === undefined)
+      ? '<span class="muted">no disponible</span>'
+      : `₡${nf.format(r.tc_real)}`;
+    const error = (r.error === null || r.error === undefined)
+      ? '<span class="muted">—</span>'
+      : `${r.error >= 0 ? "+" : ""}₡${nf.format(r.error)} (${nf.format(r.error_pct)} %)`;
+    box.innerHTML = `
+      <div class="grid">
+        <div><span class="label">Fecha</span><span class="value">${r.fecha}${badge}</span></div>
+        <div><span class="label">TC actual</span><span class="value">₡${nf.format(r.tc_actual)}</span></div>
+        <div><span class="label">Retorno previsto</span><span class="value">${r.retorno_pct >= 0 ? "+" : ""}${nf3.format(r.retorno_pct)} %</span></div>
+        <div><span class="label">TC previsto t+20</span><span class="value big">₡${nf.format(r.tc_previsto)}</span></div>
+        <div><span class="label">Fecha objetivo</span><span class="value">${r.fecha_objetivo || "—"}</span></div>
+        <div><span class="label">TC real t+20</span><span class="value">${real}</span></div>
+        <div><span class="label">Error</span><span class="value">${error}</span></div>
+      </div>
+      ${r.test ? '<div class="banner">El objetivo de esta fecha cae en la prueba 2025–2026. Úsala solo para inspección; no para ajustar el modelo.</div>' : ""}
+    `;
+  }
+
+  function initSelect() {
+    const sel = document.getElementById("fecha");
+    if (!P.length) {
+      sel.innerHTML = "<option>Sin datos</option>";
+      return;
+    }
+    const rows = [...P].sort((a, b) => b.fecha.localeCompare(a.fecha));
+    for (const r of rows) {
+      const opt = document.createElement("option");
+      opt.value = r.fecha;
+      opt.textContent = r.fecha + (r.test ? " (prueba)" : "");
+      sel.appendChild(opt);
+    }
+    // Por defecto, la fecha más reciente de validación con valor real.
+    // Así la primera vista no cae en la prueba sellada.
+    const withReal = rows.find(r => !r.test && r.tc_real !== null && r.tc_real !== undefined)
+      || rows.find(r => r.tc_real !== null && r.tc_real !== undefined)
+      || rows[0];
+    sel.value = withReal.fecha;
+    sel.addEventListener("change", renderHist);
+    renderHist();
+  }
+
+  function renderModelo() {
+    const m = M.metricas_validacion;
+    document.getElementById("modelo").innerHTML = `
+      <div class="grid">
+        <div><span class="label">Modelo</span><span class="value">${M.modelo}</span></div>
+        <div><span class="label">Grupo</span><span class="value">${M.grupo}</span></div>
+        <div><span class="label">Features</span><span class="value">${M.features.length}</span></div>
+        <div><span class="label">Entrenamiento</span><span class="value">${M.n_entrenamiento} orígenes</span></div>
+        <div><span class="label">MAE validación</span><span class="value">₡${nf.format(m.MAE)}</span></div>
+        <div><span class="label">RMSE validación</span><span class="value">₡${nf.format(m.RMSE)}</span></div>
+        <div><span class="label">MAPE validación</span><span class="value">${nf.format(m.MAPE_pct)} %</span></div>
+        <div><span class="label">Prueba 2026</span><span class="value">evaluación final</span></div>
+      </div>
+    `;
+  }
+
+  function render2026() {
+    const box = document.getElementById("eval2026");
+    const e = M.metricas_2026;
+    if (!e) {
+      box.innerHTML = '<p class="muted">No disponible. Regenerar el modelo con exportar_modelo.py.</p>';
+      return;
+    }
+    const r = e.ridge_b, p = e.persistencia;
+    const diff = p.MAE - r.MAE;
+    const fav = diff >= 0 ? "a favor de Ridge B" : "a favor de persistencia";
+    box.innerHTML = `
+      <div class="grid">
+        <div><span class="label">Período</span><span class="value">${e.inicio} → ${e.fin}</span></div>
+        <div><span class="label">Orígenes</span><span class="value">${e.n}</span></div>
+        <div><span class="label">MAE Ridge B</span><span class="value big">₡${nf.format(r.MAE)}</span></div>
+        <div><span class="label">MAE persistencia</span><span class="value">₡${nf.format(p.MAE)}</span></div>
+        <div><span class="label">RMSE Ridge B</span><span class="value">₡${nf.format(r.RMSE)}</span></div>
+        <div><span class="label">RMSE persistencia</span><span class="value">₡${nf.format(p.RMSE)}</span></div>
+        <div><span class="label">MAPE Ridge B</span><span class="value">${nf.format(r.MAPE_pct)} %</span></div>
+        <div><span class="label">MAPE persistencia</span><span class="value">${nf.format(p.MAPE_pct)} %</span></div>
+        <div><span class="label">Diferencia de MAE</span><span class="value">₡${nf.format(diff)} ${fav}</span></div>
+      </div>
+      <p class="muted">${e.n} orígenes solapados ≈ 10 periodos independientes de 20 días.
+        La mejora es consistente, pero la potencia estadística es limitada.</p>
+    `;
+  }
+
+  renderActual();
+  render2026();
+  renderModelo();
+  initSelect();
+
+  document.getElementById("btn2026").addEventListener("click", () => {
+    // Última fecha de 2026 con valor real (la más reciente de la prueba).
+    const r = [...P].reverse().find(x => x.test && x.tc_real !== null && x.tc_real !== undefined);
+    if (r) {
+      const sel = document.getElementById("fecha");
+      sel.value = r.fecha;
+      renderHist();
+    }
+  });
+})();
+</script>
+</body>
+</html>
