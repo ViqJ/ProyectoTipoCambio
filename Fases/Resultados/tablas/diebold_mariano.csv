@@ -1,0 +1,9 @@
+modelo,DM_vs_persistencia,p_valor
+Media móvil 30,-4.594,0.0
+Prophet anual,-6.552,0.0
+"ARIMA(1,1,0)",-3.203,0.0014
+Media estacional 5a,2.587,0.0097
+MLP B2,-1.515,0.1299
+ElasticNet B2,1.351,0.1766
+Ridge B2 (mes),1.317,0.1877
+LightGBM B2,0.213,0.8314

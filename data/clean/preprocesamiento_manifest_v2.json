@@ -1,0 +1,62 @@
+{
+  "fecha_generacion": "2026-11-19 19:22",
+  "fuente_bccr": "data/raw/bccr (snapshot actualizado)",
+  "fuente_fred": "data/raw/fred",
+  "ventana": [
+    "2016-01-04",
+    "2026-11-18"
+  ],
+  "n_filas": 2728,
+  "n_columnas": 140,
+  "horizonte_sesiones": 20,
+  "variable_objetivo": "y_ret",
+  "targets_trayectoria": [
+    "y_min",
+    "y_max"
+  ],
+  "grupos": {
+    "A_TC": 26,
+    "B_TC_calendario": 61,
+    "C_TC_cal_mercado": 95,
+    "D_TC_cal_mercado_macro": 117,
+    "E_TC_cal_mercado_intl": 104,
+    "F_todo": 126
+  },
+  "particiones": [
+    {
+      "bloque": "desarrollo",
+      "n": 1483,
+      "inicio": "2016-01-04",
+      "fin": "2021-12-02"
+    },
+    {
+      "bloque": "calibración",
+      "n": 231,
+      "inicio": "2022-01-03",
+      "fin": "2022-11-30"
+    },
+    {
+      "bloque": "validación",
+      "n": 481,
+      "inicio": "2023-01-02",
+      "fin": "2024-11-29"
+    },
+    {
+      "bloque": "prueba (sellada)",
+      "n": 453,
+      "inicio": "2025-01-02",
+      "fin": "2026-10-21"
+    }
+  ],
+  "supuestos_publicacion": {
+    "exportaciones_importaciones_dias": 45,
+    "ipc_dias": 15,
+    "agregados_monetarios_dias": 30,
+    "expectativas_dias": 30,
+    "balanza_pagos_dias": 90,
+    "fred_diario_dias": "1 o 5",
+    "fred_ipc_dias": 45
+  },
+  "sha256_csv": "d37209fe8ee61771fc38782c67fe01dcc695283022f32abba50589c3dd5f58f9",
+  "random_state": 42
+}

@@ -1,0 +1,277 @@
+{
+  "codigo": 20,
+  "nombre": "Inversión directa",
+  "retrievedAt": "2026-09-07T23:02:47.759290+00:00",
+  "source": "BCCR SDDE API",
+  "urlTemplate": "https://apim.bccr.fi.cr/SDDE/api/Bccr.Ge.SDDE.Publico.Indicadores.API/indicadoresEconomicos/20/series?fechaInicio=yyyy/mm/dd&fechaFin=yyyy/mm/dd&idioma=es",
+  "observaciones": [
+    {
+      "fecha": "1999-03-31",
+      "valorDatoPorPeriodo": 143.79
+    },
+    {
+      "fecha": "1999-06-30",
+      "valorDatoPorPeriodo": 179.369
+    },
+    {
+      "fecha": "1999-09-30",
+      "valorDatoPorPeriodo": 162.481
+    },
+    {
+      "fecha": "1999-12-31",
+      "valorDatoPorPeriodo": 128.82563
+    },
+    {
+      "fecha": "2000-03-31",
+      "valorDatoPorPeriodo": 111.365059
+    },
+    {
+      "fecha": "2000-06-30",
+      "valorDatoPorPeriodo": 96.767909
+    },
+    {
+      "fecha": "2000-09-30",
+      "valorDatoPorPeriodo": 114.215969
+    },
+    {
+      "fecha": "2000-12-31",
+      "valorDatoPorPeriodo": 77.76121
+    },
+    {
+      "fecha": "2001-03-31",
+      "valorDatoPorPeriodo": 153.57596775
+    },
+    {
+      "fecha": "2001-06-30",
+      "valorDatoPorPeriodo": 62.93196875
+    },
+    {
+      "fecha": "2001-09-30",
+      "valorDatoPorPeriodo": 90.85623475
+    },
+    {
+      "fecha": "2001-12-31",
+      "valorDatoPorPeriodo": 143.47536975
+    },
+    {
+      "fecha": "2002-03-31",
+      "valorDatoPorPeriodo": 135.8237705
+    },
+    {
+      "fecha": "2002-06-30",
+      "valorDatoPorPeriodo": 78.4006535
+    },
+    {
+      "fecha": "2002-09-30",
+      "valorDatoPorPeriodo": 119.7267565
+    },
+    {
+      "fecha": "2002-12-31",
+      "valorDatoPorPeriodo": 291.3545875
+    },
+    {
+      "fecha": "2003-03-31",
+      "valorDatoPorPeriodo": 125.26472
+    },
+    {
+      "fecha": "2003-06-30",
+      "valorDatoPorPeriodo": 163.49026685
+    },
+    {
+      "fecha": "2003-09-30",
+      "valorDatoPorPeriodo": 114.177451
+    },
+    {
+      "fecha": "2003-12-31",
+      "valorDatoPorPeriodo": 145.189638
+    },
+    {
+      "fecha": "2004-03-31",
+      "valorDatoPorPeriodo": 186.475093
+    },
+    {
+      "fecha": "2004-06-30",
+      "valorDatoPorPeriodo": 149.256834
+    },
+    {
+      "fecha": "2004-09-30",
+      "valorDatoPorPeriodo": 245.382287
+    },
+    {
+      "fecha": "2004-12-31",
+      "valorDatoPorPeriodo": 152.144555
+    },
+    {
+      "fecha": "2005-03-31",
+      "valorDatoPorPeriodo": 318.517214
+    },
+    {
+      "fecha": "2005-06-30",
+      "valorDatoPorPeriodo": 214.966031
+    },
+    {
+      "fecha": "2005-09-30",
+      "valorDatoPorPeriodo": 202.517855
+    },
+    {
+      "fecha": "2005-12-31",
+      "valorDatoPorPeriodo": 168.00317
+    },
+    {
+      "fecha": "2006-03-31",
+      "valorDatoPorPeriodo": 270.48061949
+    },
+    {
+      "fecha": "2006-06-30",
+      "valorDatoPorPeriodo": 258.15297227
+    },
+    {
+      "fecha": "2006-09-30",
+      "valorDatoPorPeriodo": 524.98981201
+    },
+    {
+      "fecha": "2006-12-31",
+      "valorDatoPorPeriodo": 317.38040381
+    },
+    {
+      "fecha": "2007-03-31",
+      "valorDatoPorPeriodo": 379.21991
+    },
+    {
+      "fecha": "2007-06-30",
+      "valorDatoPorPeriodo": 418.440379
+    },
+    {
+      "fecha": "2007-09-30",
+      "valorDatoPorPeriodo": 441.304512
+    },
+    {
+      "fecha": "2007-12-31",
+      "valorDatoPorPeriodo": 394.726457
+    },
+    {
+      "fecha": "2008-03-31",
+      "valorDatoPorPeriodo": 388.35796
+    },
+    {
+      "fecha": "2008-06-30",
+      "valorDatoPorPeriodo": 804.401233
+    },
+    {
+      "fecha": "2008-09-30",
+      "valorDatoPorPeriodo": 467.317515
+    },
+    {
+      "fecha": "2008-12-31",
+      "valorDatoPorPeriodo": 412.248377
+    },
+    {
+      "fecha": "2009-03-31",
+      "valorDatoPorPeriodo": 365.537074
+    },
+    {
+      "fecha": "2009-06-30",
+      "valorDatoPorPeriodo": 267.539986
+    },
+    {
+      "fecha": "2009-09-30",
+      "valorDatoPorPeriodo": 355.193053
+    },
+    {
+      "fecha": "2009-12-31",
+      "valorDatoPorPeriodo": 350.768249
+    },
+    {
+      "fecha": "2010-03-31",
+      "valorDatoPorPeriodo": 399.83509102
+    },
+    {
+      "fecha": "2010-06-30",
+      "valorDatoPorPeriodo": 307.91781328
+    },
+    {
+      "fecha": "2010-09-30",
+      "valorDatoPorPeriodo": 311.44537442
+    },
+    {
+      "fecha": "2010-12-31",
+      "valorDatoPorPeriodo": 421.65669256
+    },
+    {
+      "fecha": "2011-03-31",
+      "valorDatoPorPeriodo": 509.87402306
+    },
+    {
+      "fecha": "2011-06-30",
+      "valorDatoPorPeriodo": 507.34197177
+    },
+    {
+      "fecha": "2011-09-30",
+      "valorDatoPorPeriodo": 572.1125024
+    },
+    {
+      "fecha": "2011-12-31",
+      "valorDatoPorPeriodo": 531.24091202
+    },
+    {
+      "fecha": "2012-03-31",
+      "valorDatoPorPeriodo": 603.36032
+    },
+    {
+      "fecha": "2012-06-30",
+      "valorDatoPorPeriodo": 553.48348181
+    },
+    {
+      "fecha": "2012-09-30",
+      "valorDatoPorPeriodo": 636.80529303
+    },
+    {
+      "fecha": "2012-12-31",
+      "valorDatoPorPeriodo": 110.18453356
+    },
+    {
+      "fecha": "2013-03-31",
+      "valorDatoPorPeriodo": 841.062333
+    },
+    {
+      "fecha": "2013-06-30",
+      "valorDatoPorPeriodo": 415.445404
+    },
+    {
+      "fecha": "2013-09-30",
+      "valorDatoPorPeriodo": 357.081773
+    },
+    {
+      "fecha": "2013-12-31",
+      "valorDatoPorPeriodo": 773.014443
+    },
+    {
+      "fecha": "2014-03-31",
+      "valorDatoPorPeriodo": 321.595642
+    },
+    {
+      "fecha": "2014-06-30",
+      "valorDatoPorPeriodo": 633.239528
+    },
+    {
+      "fecha": "2014-09-30",
+      "valorDatoPorPeriodo": 470.128281
+    },
+    {
+      "fecha": "2014-12-31",
+      "valorDatoPorPeriodo": 548.865626
+    },
+    {
+      "fecha": "2015-03-31",
+      "valorDatoPorPeriodo": 499.984717
+    },
+    {
+      "fecha": "2015-06-30",
+      "valorDatoPorPeriodo": 526.648316
+    },
+    {
+      "fecha": "2015-09-30",
+      "valorDatoPorPeriodo": 494.073647
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "ventana": [
+    "2016-03-25",
+    "2026-07-03"
+  ],
+  "frecuencia": "diaria (dias habiles)",
+  "horizonte_dias": 20,
+  "lookback_dias": 60,
+  "n_filas": 2681,
+  "variable_objetivo": "y_tc_venta_h20",
+  "targets_banda": [
+    "y_min_h20",
+    "y_max_h20"
+  ],
+  "n_features": 33,
+  "features": [
+    "tc_venta",
+    "tc_compra",
+    "rin",
+    "tpm",
+    "ventas_me",
+    "exportaciones",
+    "importaciones",
+    "spread_tc",
+    "ret_tc_venta",
+    "vol_20",
+    "tc_venta_lag1",
+    "tc_venta_lag2",
+    "tc_venta_lag3",
+    "tc_venta_lag5",
+    "tc_venta_lag10",
+    "tc_venta_lag20",
+    "tc_venta_lag60",
+    "tc_venta_ma5",
+    "tc_venta_std5",
+    "tc_venta_ma10",
+    "tc_venta_std10",
+    "tc_venta_ma20",
+    "tc_venta_std20",
+    "tc_venta_ma30",
+    "tc_venta_std30",
+    "tc_venta_ma60",
+    "tc_venta_std60",
+    "rin_diff_5",
+    "tpm_diff",
+    "ventas_me_ma20",
+    "balance_comercial",
+    "dow",
+    "mes"
+  ],
+  "particion": {
+    "train": [
+      "2016-03-25",
+      "2022-12-30"
+    ],
+    "val": [
+      "2023-01-03",
+      "2024-12-31"
+    ],
+    "test": [
+      "2025-01-01",
+      "2026-07-03"
+    ]
+  },
+  "series_fuente_bccr": [
+    33,
+    159,
+    317,
+    318,
+    3541,
+    5970,
+    22492
+  ],
+  "random_state": 42
+}

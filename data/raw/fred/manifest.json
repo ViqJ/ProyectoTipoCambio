@@ -1,0 +1,42 @@
+{
+  "DFF": {
+    "name": "Federal Funds Effective Rate (daily)",
+    "n": 4705,
+    "start": "2014-01-01",
+    "end": "2026-11-18",
+    "sha256": "5b9d77dcfcec245870f59bb852ad6f6609e367198998fa7d45810065b0b6920d",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF&cosd=2014-01-01"
+  },
+  "DGS10": {
+    "name": "10-Year Treasury Constant Maturity Rate (daily)",
+    "n": 3221,
+    "start": "2014-01-02",
+    "end": "2026-11-18",
+    "sha256": "a8ba76b5fdf50c4fc42ffb7782f1d6189e4a1f6ff3fc14334971d54f90816b8b",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2014-01-01"
+  },
+  "DCOILWTICO": {
+    "name": "Crude Oil WTI Spot Price (daily)",
+    "n": 3214,
+    "start": "2014-01-02",
+    "end": "2026-11-17",
+    "sha256": "c989c76f0b564b0cc0bdecdcac59c97ad185f8b420d95391c49b976dd405a924",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO&cosd=2014-01-01"
+  },
+  "DTWEXBGS": {
+    "name": "Nominal Broad U.S. Dollar Index (daily)",
+    "n": 3205,
+    "start": "2014-01-02",
+    "end": "2026-11-13",
+    "sha256": "47c022ac3e9702f7fff0be06f7b91d9982c09b5751d6d363b4c8a9e211abf2d8",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2014-01-01"
+  },
+  "CPIAUCSL": {
+    "name": "US CPI All Urban Consumers (monthly)",
+    "n": 153,
+    "start": "2014-01-01",
+    "end": "2026-10-01",
+    "sha256": "4fab3652e82c2e09aa08ec5f45dde428522099418724ac422ec644c65b70c7b0",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL&cosd=2014-01-01"
+  }
+}

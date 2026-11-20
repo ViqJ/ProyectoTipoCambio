@@ -1,0 +1,1573 @@
+{
+  "codigo": 33,
+  "nombre": "Exportaciones FOB, millones de EUA dólares",
+  "retrievedAt": "2026-09-07T23:02:11.669483+00:00",
+  "source": "BCCR SDDE API",
+  "urlTemplate": "https://apim.bccr.fi.cr/SDDE/api/Bccr.Ge.SDDE.Publico.Indicadores.API/indicadoresEconomicos/33/series?fechaInicio=yyyy/mm/dd&fechaFin=yyyy/mm/dd&idioma=es",
+  "observaciones": [
+    {
+      "fecha": "1994-01-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1994-02-28",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1994-03-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1994-04-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1994-05-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1994-06-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1994-07-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1994-08-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1994-09-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1994-10-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1994-11-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1994-12-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1995-01-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1995-02-28",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1995-03-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1995-04-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1995-05-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1995-06-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1995-07-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1995-08-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1995-09-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1995-10-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1995-11-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1995-12-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1996-01-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1996-02-29",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1996-03-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1996-04-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1996-05-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1996-06-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1996-07-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1996-08-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1996-09-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1996-10-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1996-11-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1996-12-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1997-01-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1997-02-28",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1997-03-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1997-04-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1997-05-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1997-06-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1997-07-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1997-08-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1997-09-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1997-10-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1997-11-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1997-12-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1998-01-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1998-02-28",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1998-03-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1998-04-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1998-05-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1998-06-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1998-07-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1998-08-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1998-09-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1998-10-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1998-11-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1998-12-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1999-01-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1999-02-28",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1999-03-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1999-04-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1999-05-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1999-06-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1999-07-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1999-08-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1999-09-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1999-10-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1999-11-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "1999-12-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2000-01-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2000-02-29",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2000-03-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2000-04-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2000-05-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2000-06-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2000-07-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2000-08-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2000-09-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2000-10-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2000-11-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2000-12-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2001-01-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2001-02-28",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2001-03-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2001-04-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2001-05-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2001-06-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2001-07-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2001-08-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2001-09-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2001-10-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2001-11-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2001-12-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2002-01-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2002-02-28",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2002-03-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2002-04-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2002-05-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2002-06-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2002-07-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2002-08-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2002-09-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2002-10-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2002-11-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2002-12-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2003-01-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2003-02-28",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2003-03-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2003-04-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2003-05-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2003-06-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2003-07-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2003-08-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2003-09-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2003-10-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2003-11-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2003-12-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2004-01-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2004-02-29",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2004-03-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2004-04-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2004-05-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2004-06-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2004-07-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2004-08-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2004-09-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2004-10-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2004-11-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2004-12-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2005-01-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2005-02-28",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2005-03-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2005-04-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2005-05-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2005-06-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2005-07-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2005-08-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2005-09-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2005-10-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2005-11-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2005-12-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2006-01-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2006-02-28",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2006-03-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2006-04-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2006-05-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2006-06-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2006-07-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2006-08-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2006-09-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2006-10-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2006-11-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2006-12-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2007-01-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2007-02-28",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2007-03-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2007-04-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2007-05-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2007-06-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2007-07-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2007-08-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2007-09-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2007-10-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2007-11-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2007-12-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2008-01-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2008-02-29",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2008-03-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2008-04-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2008-05-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2008-06-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2008-07-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2008-08-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2008-09-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2008-10-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2008-11-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2008-12-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2009-01-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2009-02-28",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2009-03-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2009-04-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2009-05-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2009-06-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2009-07-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2009-08-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2009-09-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2009-10-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2009-11-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2009-12-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2010-01-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2010-02-28",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2010-03-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2010-04-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2010-05-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2010-06-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2010-07-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2010-08-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2010-09-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2010-10-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2010-11-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2010-12-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2011-01-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2011-02-28",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2011-03-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2011-04-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2011-05-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2011-06-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2011-07-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2011-08-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2011-09-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2011-10-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2011-11-30",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2011-12-31",
+      "valorDatoPorPeriodo": null
+    },
+    {
+      "fecha": "2012-01-31",
+      "valorDatoPorPeriodo": 655.63618554
+    },
+    {
+      "fecha": "2012-02-29",
+      "valorDatoPorPeriodo": 722.96382955
+    },
+    {
+      "fecha": "2012-03-31",
+      "valorDatoPorPeriodo": 838.64113356
+    },
+    {
+      "fecha": "2012-04-30",
+      "valorDatoPorPeriodo": 751.90919174
+    },
+    {
+      "fecha": "2012-05-31",
+      "valorDatoPorPeriodo": 837.58371254
+    },
+    {
+      "fecha": "2012-06-30",
+      "valorDatoPorPeriodo": 752.83479863
+    },
+    {
+      "fecha": "2012-07-31",
+      "valorDatoPorPeriodo": 694.26449775
+    },
+    {
+      "fecha": "2012-08-31",
+      "valorDatoPorPeriodo": 703.22916836
+    },
+    {
+      "fecha": "2012-09-30",
+      "valorDatoPorPeriodo": 705.31190738
+    },
+    {
+      "fecha": "2012-10-31",
+      "valorDatoPorPeriodo": 702.93816003
+    },
+    {
+      "fecha": "2012-11-30",
+      "valorDatoPorPeriodo": 729.08477145
+    },
+    {
+      "fecha": "2012-12-31",
+      "valorDatoPorPeriodo": 652.92807762
+    },
+    {
+      "fecha": "2013-01-31",
+      "valorDatoPorPeriodo": 678.68711527
+    },
+    {
+      "fecha": "2013-02-28",
+      "valorDatoPorPeriodo": 718.98001833
+    },
+    {
+      "fecha": "2013-03-31",
+      "valorDatoPorPeriodo": 792.13550553
+    },
+    {
+      "fecha": "2013-04-30",
+      "valorDatoPorPeriodo": 764.75510303
+    },
+    {
+      "fecha": "2013-05-31",
+      "valorDatoPorPeriodo": 780.07097751
+    },
+    {
+      "fecha": "2013-06-30",
+      "valorDatoPorPeriodo": 700.59999758
+    },
+    {
+      "fecha": "2013-07-31",
+      "valorDatoPorPeriodo": 682.59410301
+    },
+    {
+      "fecha": "2013-08-31",
+      "valorDatoPorPeriodo": 689.92878577
+    },
+    {
+      "fecha": "2013-09-30",
+      "valorDatoPorPeriodo": 699.07855255
+    },
+    {
+      "fecha": "2013-10-31",
+      "valorDatoPorPeriodo": 738.40419087
+    },
+    {
+      "fecha": "2013-11-30",
+      "valorDatoPorPeriodo": 724.97717909
+    },
+    {
+      "fecha": "2013-12-31",
+      "valorDatoPorPeriodo": 677.40825926
+    },
+    {
+      "fecha": "2014-01-31",
+      "valorDatoPorPeriodo": 673.90067912
+    },
+    {
+      "fecha": "2014-02-28",
+      "valorDatoPorPeriodo": 753.83116662
+    },
+    {
+      "fecha": "2014-03-31",
+      "valorDatoPorPeriodo": 817.72698225
+    },
+    {
+      "fecha": "2014-04-30",
+      "valorDatoPorPeriodo": 776.58398971
+    },
+    {
+      "fecha": "2014-05-31",
+      "valorDatoPorPeriodo": 843.33625179
+    },
+    {
+      "fecha": "2014-06-30",
+      "valorDatoPorPeriodo": 792.80179095
+    },
+    {
+      "fecha": "2014-07-31",
+      "valorDatoPorPeriodo": 747.93748745
+    },
+    {
+      "fecha": "2014-08-31",
+      "valorDatoPorPeriodo": 724.91629277
+    },
+    {
+      "fecha": "2014-09-30",
+      "valorDatoPorPeriodo": 735.19760422
+    },
+    {
+      "fecha": "2014-10-31",
+      "valorDatoPorPeriodo": 773.67357793
+    },
+    {
+      "fecha": "2014-11-30",
+      "valorDatoPorPeriodo": 751.24018761
+    },
+    {
+      "fecha": "2014-12-31",
+      "valorDatoPorPeriodo": 744.3183362
+    },
+    {
+      "fecha": "2015-01-31",
+      "valorDatoPorPeriodo": 702.42327812
+    },
+    {
+      "fecha": "2015-02-28",
+      "valorDatoPorPeriodo": 745.1326587
+    },
+    {
+      "fecha": "2015-03-31",
+      "valorDatoPorPeriodo": 847.72888004
+    },
+    {
+      "fecha": "2015-04-30",
+      "valorDatoPorPeriodo": 781.28628437
+    },
+    {
+      "fecha": "2015-05-31",
+      "valorDatoPorPeriodo": 846.74214174
+    },
+    {
+      "fecha": "2015-06-30",
+      "valorDatoPorPeriodo": 814.16038809
+    },
+    {
+      "fecha": "2015-07-31",
+      "valorDatoPorPeriodo": 760.10020421
+    },
+    {
+      "fecha": "2015-08-31",
+      "valorDatoPorPeriodo": 717.04184759
+    },
+    {
+      "fecha": "2015-09-30",
+      "valorDatoPorPeriodo": 705.95610725
+    },
+    {
+      "fecha": "2015-10-31",
+      "valorDatoPorPeriodo": 777.55002267
+    },
+    {
+      "fecha": "2015-11-30",
+      "valorDatoPorPeriodo": 778.11363807
+    },
+    {
+      "fecha": "2015-12-31",
+      "valorDatoPorPeriodo": 725.08051305
+    },
+    {
+      "fecha": "2016-01-31",
+      "valorDatoPorPeriodo": 708.7364171
+    },
+    {
+      "fecha": "2016-02-29",
+      "valorDatoPorPeriodo": 842.67305754
+    },
+    {
+      "fecha": "2016-03-31",
+      "valorDatoPorPeriodo": 842.12400842
+    },
+    {
+      "fecha": "2016-04-30",
+      "valorDatoPorPeriodo": 884.14207142
+    },
+    {
+      "fecha": "2016-05-31",
+      "valorDatoPorPeriodo": 948.24818026
+    },
+    {
+      "fecha": "2016-06-30",
+      "valorDatoPorPeriodo": 836.92316316
+    },
+    {
+      "fecha": "2016-07-31",
+      "valorDatoPorPeriodo": 780.41221524
+    },
+    {
+      "fecha": "2016-08-31",
+      "valorDatoPorPeriodo": 764.14851684
+    },
+    {
+      "fecha": "2016-09-30",
+      "valorDatoPorPeriodo": 827.15498966
+    },
+    {
+      "fecha": "2016-10-31",
+      "valorDatoPorPeriodo": 818.85059315
+    },
+    {
+      "fecha": "2016-11-30",
+      "valorDatoPorPeriodo": 851.28784199
+    },
+    {
+      "fecha": "2016-12-31",
+      "valorDatoPorPeriodo": 819.45972532
+    },
+    {
+      "fecha": "2017-01-31",
+      "valorDatoPorPeriodo": 757.31478396
+    },
+    {
+      "fecha": "2017-02-28",
+      "valorDatoPorPeriodo": 835.72804483
+    },
+    {
+      "fecha": "2017-03-31",
+      "valorDatoPorPeriodo": 950.82249311
+    },
+    {
+      "fecha": "2017-04-30",
+      "valorDatoPorPeriodo": 897.85491715
+    },
+    {
+      "fecha": "2017-05-31",
+      "valorDatoPorPeriodo": 997.5002735
+    },
+    {
+      "fecha": "2017-06-30",
+      "valorDatoPorPeriodo": 960.09506071
+    },
+    {
+      "fecha": "2017-07-31",
+      "valorDatoPorPeriodo": 865.86328001
+    },
+    {
+      "fecha": "2017-08-31",
+      "valorDatoPorPeriodo": 862.02472804
+    },
+    {
+      "fecha": "2017-09-30",
+      "valorDatoPorPeriodo": 887.45464378
+    },
+    {
+      "fecha": "2017-10-31",
+      "valorDatoPorPeriodo": 893.28818878
+    },
+    {
+      "fecha": "2017-11-30",
+      "valorDatoPorPeriodo": 914.64881924
+    },
+    {
+      "fecha": "2017-12-31",
+      "valorDatoPorPeriodo": 808.90996123
+    },
+    {
+      "fecha": "2018-01-31",
+      "valorDatoPorPeriodo": 794.39131744
+    },
+    {
+      "fecha": "2018-02-28",
+      "valorDatoPorPeriodo": 880.00843482
+    },
+    {
+      "fecha": "2018-03-31",
+      "valorDatoPorPeriodo": 1071.60791571
+    },
+    {
+      "fecha": "2018-04-30",
+      "valorDatoPorPeriodo": 940.82963669
+    },
+    {
+      "fecha": "2018-05-31",
+      "valorDatoPorPeriodo": 1064.46680649
+    },
+    {
+      "fecha": "2018-06-30",
+      "valorDatoPorPeriodo": 974.15736378
+    },
+    {
+      "fecha": "2018-07-31",
+      "valorDatoPorPeriodo": 924.80968746
+    },
+    {
+      "fecha": "2018-08-31",
+      "valorDatoPorPeriodo": 947.6556445
+    },
+    {
+      "fecha": "2018-09-30",
+      "valorDatoPorPeriodo": 883.89527805
+    },
+    {
+      "fecha": "2018-10-31",
+      "valorDatoPorPeriodo": 999.49709573
+    },
+    {
+      "fecha": "2018-11-30",
+      "valorDatoPorPeriodo": 946.84154464
+    },
+    {
+      "fecha": "2018-12-31",
+      "valorDatoPorPeriodo": 852.08425285
+    },
+    {
+      "fecha": "2019-01-31",
+      "valorDatoPorPeriodo": 826.04119284
+    },
+    {
+      "fecha": "2019-02-28",
+      "valorDatoPorPeriodo": 896.20530615
+    },
+    {
+      "fecha": "2019-03-31",
+      "valorDatoPorPeriodo": 1051.46792193
+    },
+    {
+      "fecha": "2019-04-30",
+      "valorDatoPorPeriodo": 957.45101548
+    },
+    {
+      "fecha": "2019-05-31",
+      "valorDatoPorPeriodo": 1069.91955642
+    },
+    {
+      "fecha": "2019-06-30",
+      "valorDatoPorPeriodo": 969.60870398
+    },
+    {
+      "fecha": "2019-07-31",
+      "valorDatoPorPeriodo": 929.96201982
+    },
+    {
+      "fecha": "2019-08-31",
+      "valorDatoPorPeriodo": 959.47140336
+    },
+    {
+      "fecha": "2019-09-30",
+      "valorDatoPorPeriodo": 938.80803623
+    },
+    {
+      "fecha": "2019-10-31",
+      "valorDatoPorPeriodo": 987.12864834
+    },
+    {
+      "fecha": "2019-11-30",
+      "valorDatoPorPeriodo": 977.73948245
+    },
+    {
+      "fecha": "2019-12-31",
+      "valorDatoPorPeriodo": 870.34497622
+    },
+    {
+      "fecha": "2020-01-31",
+      "valorDatoPorPeriodo": 820.7479136
+    },
+    {
+      "fecha": "2020-02-29",
+      "valorDatoPorPeriodo": 1034.36265618
+    },
+    {
+      "fecha": "2020-03-31",
+      "valorDatoPorPeriodo": 1138.34314569
+    },
+    {
+      "fecha": "2020-04-30",
+      "valorDatoPorPeriodo": 842.49342379
+    },
+    {
+      "fecha": "2020-05-31",
+      "valorDatoPorPeriodo": 846.24507284
+    },
+    {
+      "fecha": "2020-06-30",
+      "valorDatoPorPeriodo": 927.15114351
+    },
+    {
+      "fecha": "2020-07-31",
+      "valorDatoPorPeriodo": 925.7520905
+    },
+    {
+      "fecha": "2020-08-31",
+      "valorDatoPorPeriodo": 945.56433826
+    },
+    {
+      "fecha": "2020-09-30",
+      "valorDatoPorPeriodo": 979.96600902
+    },
+    {
+      "fecha": "2020-10-31",
+      "valorDatoPorPeriodo": 1045.94423838
+    },
+    {
+      "fecha": "2020-11-30",
+      "valorDatoPorPeriodo": 1067.1451677
+    },
+    {
+      "fecha": "2020-12-31",
+      "valorDatoPorPeriodo": 1036.74284611
+    },
+    {
+      "fecha": "2021-01-31",
+      "valorDatoPorPeriodo": 949.0497205
+    },
+    {
+      "fecha": "2021-02-28",
+      "valorDatoPorPeriodo": 1103.74819055
+    },
+    {
+      "fecha": "2021-03-31",
+      "valorDatoPorPeriodo": 1261.37554907
+    },
+    {
+      "fecha": "2021-04-30",
+      "valorDatoPorPeriodo": 1112.90258528
+    },
+    {
+      "fecha": "2021-05-31",
+      "valorDatoPorPeriodo": 1281.21162461
+    },
+    {
+      "fecha": "2021-06-30",
+      "valorDatoPorPeriodo": 1310.61231041
+    },
+    {
+      "fecha": "2021-07-31",
+      "valorDatoPorPeriodo": 1238.28018702
+    },
+    {
+      "fecha": "2021-08-31",
+      "valorDatoPorPeriodo": 1175.29883001
+    },
+    {
+      "fecha": "2021-09-30",
+      "valorDatoPorPeriodo": 1228.25934673
+    },
+    {
+      "fecha": "2021-10-31",
+      "valorDatoPorPeriodo": 1304.10736307
+    },
+    {
+      "fecha": "2021-11-30",
+      "valorDatoPorPeriodo": 1191.37553027
+    },
+    {
+      "fecha": "2021-12-31",
+      "valorDatoPorPeriodo": 1204.32830263
+    },
+    {
+      "fecha": "2022-01-31",
+      "valorDatoPorPeriodo": 1144.92583831
+    },
+    {
+      "fecha": "2022-02-28",
+      "valorDatoPorPeriodo": 1198.02446071
+    },
+    {
+      "fecha": "2022-03-31",
+      "valorDatoPorPeriodo": 1502.0165836
+    },
+    {
+      "fecha": "2022-04-30",
+      "valorDatoPorPeriodo": 1208.3429788
+    },
+    {
+      "fecha": "2022-05-31",
+      "valorDatoPorPeriodo": 1142.80320078
+    },
+    {
+      "fecha": "2022-06-30",
+      "valorDatoPorPeriodo": 1252.40728792
+    },
+    {
+      "fecha": "2022-07-31",
+      "valorDatoPorPeriodo": 1348.4007638
+    },
+    {
+      "fecha": "2022-08-31",
+      "valorDatoPorPeriodo": 1396.0868924
+    },
+    {
+      "fecha": "2022-09-30",
+      "valorDatoPorPeriodo": 1417.68811191
+    },
+    {
+      "fecha": "2022-10-31",
+      "valorDatoPorPeriodo": 1359.95679181
+    },
+    {
+      "fecha": "2022-11-30",
+      "valorDatoPorPeriodo": 1383.02806184
+    },
+    {
+      "fecha": "2022-12-31",
+      "valorDatoPorPeriodo": 1341.23549662
+    },
+    {
+      "fecha": "2023-01-31",
+      "valorDatoPorPeriodo": 1299.65355979
+    },
+    {
+      "fecha": "2023-02-28",
+      "valorDatoPorPeriodo": 1457.96088514
+    },
+    {
+      "fecha": "2023-03-31",
+      "valorDatoPorPeriodo": 1632.62406996
+    },
+    {
+      "fecha": "2023-04-30",
+      "valorDatoPorPeriodo": 1394.26188564
+    },
+    {
+      "fecha": "2023-05-31",
+      "valorDatoPorPeriodo": 1658.78946057
+    },
+    {
+      "fecha": "2023-06-30",
+      "valorDatoPorPeriodo": 1620.21228332
+    },
+    {
+      "fecha": "2023-07-31",
+      "valorDatoPorPeriodo": 1419.57435982
+    },
+    {
+      "fecha": "2023-08-31",
+      "valorDatoPorPeriodo": 1550.85706039
+    },
+    {
+      "fecha": "2023-09-30",
+      "valorDatoPorPeriodo": 1528.05395544
+    },
+    {
+      "fecha": "2023-10-31",
+      "valorDatoPorPeriodo": 1589.62528605
+    },
+    {
+      "fecha": "2023-11-30",
+      "valorDatoPorPeriodo": 1532.57154588
+    },
+    {
+      "fecha": "2023-12-31",
+      "valorDatoPorPeriodo": 1470.65108325
+    },
+    {
+      "fecha": "2024-01-31",
+      "valorDatoPorPeriodo": 1346.8217909
+    },
+    {
+      "fecha": "2024-02-29",
+      "valorDatoPorPeriodo": 1567.76597046
+    },
+    {
+      "fecha": "2024-03-31",
+      "valorDatoPorPeriodo": 1735.41412219
+    },
+    {
+      "fecha": "2024-04-30",
+      "valorDatoPorPeriodo": 1535.14454695
+    },
+    {
+      "fecha": "2024-05-31",
+      "valorDatoPorPeriodo": 1781.9775651
+    },
+    {
+      "fecha": "2024-06-30",
+      "valorDatoPorPeriodo": 1698.1916291
+    },
+    {
+      "fecha": "2024-07-31",
+      "valorDatoPorPeriodo": 1599.11689433
+    },
+    {
+      "fecha": "2024-08-31",
+      "valorDatoPorPeriodo": 1632.32303546
+    },
+    {
+      "fecha": "2024-09-30",
+      "valorDatoPorPeriodo": 1701.89704141
+    },
+    {
+      "fecha": "2024-10-31",
+      "valorDatoPorPeriodo": 1819.33773299
+    },
+    {
+      "fecha": "2024-11-30",
+      "valorDatoPorPeriodo": 1771.31779312
+    },
+    {
+      "fecha": "2024-12-31",
+      "valorDatoPorPeriodo": 1712.87943042
+    },
+    {
+      "fecha": "2025-01-31",
+      "valorDatoPorPeriodo": 1375.91722903
+    },
+    {
+      "fecha": "2025-02-28",
+      "valorDatoPorPeriodo": 1794.89732283
+    },
+    {
+      "fecha": "2025-03-31",
+      "valorDatoPorPeriodo": 1978.30811531
+    },
+    {
+      "fecha": "2025-04-30",
+      "valorDatoPorPeriodo": 1779.64146113
+    },
+    {
+      "fecha": "2025-05-31",
+      "valorDatoPorPeriodo": 1980.96643649
+    },
+    {
+      "fecha": "2025-06-30",
+      "valorDatoPorPeriodo": 2046.56718406
+    },
+    {
+      "fecha": "2025-07-31",
+      "valorDatoPorPeriodo": 2140.15059242
+    },
+    {
+      "fecha": "2025-08-31",
+      "valorDatoPorPeriodo": 1872.88391011
+    },
+    {
+      "fecha": "2025-09-30",
+      "valorDatoPorPeriodo": 1901.49147974
+    },
+    {
+      "fecha": "2025-10-31",
+      "valorDatoPorPeriodo": 2115.85016996
+    },
+    {
+      "fecha": "2025-11-30",
+      "valorDatoPorPeriodo": 1907.64876016
+    },
+    {
+      "fecha": "2025-12-31",
+      "valorDatoPorPeriodo": 1765.96146102
+    },
+    {
+      "fecha": "2026-01-31",
+      "valorDatoPorPeriodo": 1522.81021487
+    },
+    {
+      "fecha": "2026-02-28",
+      "valorDatoPorPeriodo": 1831.66786181
+    },
+    {
+      "fecha": "2026-03-31",
+      "valorDatoPorPeriodo": 2139.52795422
+    },
+    {
+      "fecha": "2026-04-30",
+      "valorDatoPorPeriodo": 1847.53883427
+    },
+    {
+      "fecha": "2026-05-31",
+      "valorDatoPorPeriodo": 2121.3894588
+    },
+    {
+      "fecha": "2026-06-30",
+      "valorDatoPorPeriodo": 2152.72527598
+    },
+    {
+      "fecha": "2026-07-31",
+      "valorDatoPorPeriodo": 2036.62115439
+    }
+  ]
+}

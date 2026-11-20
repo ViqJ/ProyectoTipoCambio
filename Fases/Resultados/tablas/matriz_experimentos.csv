@@ -1,0 +1,7 @@
+grupo,n_features,n_completo,inicio,fin
+A_TC,26,2648,2016-03-30,2026-10-21
+B_TC_calendario,61,2648,2016-03-30,2026-10-21
+C_TC_cal_mercado,95,2648,2016-03-30,2026-10-21
+D_TC_cal_mercado_macro,117,2648,2016-03-30,2026-10-21
+E_TC_cal_mercado_intl,104,2646,2016-03-30,2026-10-21
+F_todo,126,2646,2016-03-30,2026-10-21

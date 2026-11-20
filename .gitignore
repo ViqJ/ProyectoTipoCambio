@@ -1,0 +1,21 @@
+# Python / entorno virtual
+.venv/
+__pycache__/
+*.pyc
+
+# Secretos (nunca subir)
+*.env
+.env
+*.key
+.credentials
+
+# Datos sensibles o temporales
+*.tmp
+tmp_*.py
+
+# Node (por si acaso)
+node_modules/
+
+# OS
+Thumbs.db
+.DS_Store

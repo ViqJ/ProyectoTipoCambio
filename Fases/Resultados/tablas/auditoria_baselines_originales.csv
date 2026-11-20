@@ -1,0 +1,7 @@
+partición,modelo,n,MAE,MAPE_%
+train (purgado),Persistencia,1746,5.797,0.955
+train (purgado),Media móvil 30,1746,7.701,1.264
+validación,Persistencia,502,5.882,1.105
+validación,Media móvil 30,502,9.028,1.694
+prueba,Persistencia,393,4.319,0.893
+prueba,Media móvil 30,393,5.602,1.172
