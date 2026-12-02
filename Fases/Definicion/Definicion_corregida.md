@@ -5,16 +5,6 @@
 **Integrantes:** Leonardo Calderón Rivera C31452, Juan José Víquez Ríos C38567
 **Entregable:** Fase 1 de CRISP-ML(Q) — Comprensión del negocio y de los datos (versión corregida)
 
-> **Nota de esta versión.** Este documento es una **corrección** de la Fase 1 original. Se
-> atendieron las observaciones del profesor en tres frentes: (i) se completó el índice y la
-> revisión de literatura; (ii) se **cambiaron las métricas de éxito**, que eran de inferencia
-> estadística dentro de muestra ($R^2$ ajustado y prueba $F$), por **métricas fuera de muestra**
-> (MAE/MAPE frente a líneas base, y **cobertura y ancho de la banda** de pronóstico); (iii) se
-> detallaron la descripción estadística de los datos (por régimen y para la ventana de modelado),
-> el estudio de factibilidad (recursos, requerimientos, supuestos, restricciones y costo-beneficio)
-> y el plan de trabajo (con fechas y carta Gantt). Además, se **actualizó el modelo a una red
-> neuronal**, en línea con la decisión tomada por el equipo tras la primera entrega.
-
 ---
 
 ## Índice
